@@ -1,0 +1,62 @@
+[
+    {
+        "id":1,
+        "question":"What is capital of France?",
+        "options":["Berlin","Madrid","Paris","Rome"],
+        "correctOption":"Paris"
+    },
+    {
+        "id":2,
+        "question":"Which planet is called Red planent?",
+        "options":["Venus","Mars","Jupiter","Saturn"],
+        "correctOption":"Mars"
+    },
+    {
+         "id":3,
+         "question":"What is the only mammal taht cannot jump?",
+         "options":["Elephant","Cheetah","Tiger","Monkey"],
+         "correctOption":"Elephant"
+    },
+    {
+         "id":4,
+         "question":"What is the largest retail in the world",
+         "options":["TCS","Amazon","Walmart","Google"],
+         "correctOption":"Elephant"
+    },
+    {
+         "id":5,
+         "question":"What city is known as The Eternal City ?",
+         "options":["Italy","America","Egypt","Rome"],
+         "correctOption":"Rome"
+    },
+    {
+         "id":6,
+         "question":"Which country has the most islands?",
+         "options":["Swedan","Chine","India","Germany"],
+         "correctOption":"Swedan"
+    },
+    {
+         "id":7,
+         "question":"Which is the capital of India?",
+         "options":["Bihar","Delhi","Tamilnadu","Kerala"],
+         "correctOption":"Delhi"
+    },
+    {
+         "id":8,
+         "question":"Which country has won the most World Cups??",
+         "options":["Turkey","Italy","Brazil","Thailand"],
+         "correctOption":"Brazil"
+    },
+    {
+         "id":9,
+         "question":"What is the world's fastest bird?",
+         "options":[" Peregrine falcon","hen","chik","woodenbuck"],
+         "correctOption":"Peregrine falcon"
+    },
+    {
+         "id":10,
+         "question":"How many hearts does an octopus have??",
+         "options":["one","five","ten","three"],
+         "correctOption":"three "
+    }
+]
